@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Icon from './components/ui-icon';
 import HeroCarousel from './components/hero-carousel';
+import ProductCatalog from './components/product-catalog';
 
 const STORE_URL = 'https://smartstore.naver.com/kwdt-sasak-dog';
 
@@ -12,20 +13,7 @@ export default function Home() {
     </header>
     <main>
       <HeroCarousel/>
-      <section id="shop" className="shop-section" aria-labelledby="shop-title">
-        <div className="section-heading"><div><p className="eyebrow">FIND YOUR SCISSORS</p><h2 id="shop-title">당신의 다음 가위를 만나보세요.</h2></div><p>헤어부터 애견미용까지, 용도에 맞는 선택.</p></div>
-        <div className="shop-grid">
-          <a className="shop-card" href={STORE_URL} target="_blank" rel="noopener noreferrer">
-            <div className="shop-image"><Image src="/images/hero-hair-autumn.png" alt="미용 가위와 빗을 배치한 헤어 가위 연출 이미지" fill sizes="(max-width: 700px) calc(100vw - 48px), 550px"/></div>
-            <div className="shop-card-copy"><p className="eyebrow">HAIR SCISSORS</p><h3>헤어 미용 가위</h3><p>매일 손에 쥐는 한 자루, 내 손에 맞게.</p><span className="shop-card-action">스마트스토어에서 살펴보기 ↗<span className="sr-only"> · 새 창</span></span></div>
-          </a>
-          <a className="shop-card" href={STORE_URL} target="_blank" rel="noopener noreferrer">
-            <div className="shop-image"><Image src="/images/hero-pet-autumn.png" alt="린넨 위에 놓인 애견미용 커브 가위 연출 이미지" fill sizes="(max-width: 700px) calc(100vw - 48px), 550px"/></div>
-            <div className="shop-card-copy"><p className="eyebrow">PET GROOMING SCISSORS</p><h3>애견미용 가위</h3><p>부드러운 라인과 섬세한 마무리를 위해.</p><span className="shop-card-action">스마트스토어에서 살펴보기 ↗<span className="sr-only"> · 새 창</span></span></div>
-          </a>
-        </div>
-        <p className="shop-disclaimer">이미지는 연출 이미지입니다. 실제 판매 상품과 가격·재고·구매 조건은 스마트스토어에서 확인해주세요.</p>
-      </section>
+      <ProductCatalog/>
       <section id="care-benefits" className="care-benefits" aria-labelledby="care-benefits-title">
         <div className="care-heading">
           <p className="eyebrow">AFTER CARE BENEFIT · 가위 구매 고객 혜택</p>
