@@ -251,7 +251,7 @@ body > main > section:not(.video-hero, .about) {
   position: relative;
   isolation: isolate;
   grid-template-columns: 1fr;
-  min-height: max(630px, 82svh);
+  min-height: clamp(470px, 63svh, 600px);
   align-items: end;
   background: #14271e;
 }
@@ -272,7 +272,7 @@ body > main > section:not(.video-hero, .about) {
 .video-hero .carousel-copy {
   position: relative;
   z-index: 1;
-  padding: 145px 28px 92px;
+  padding: 112px 28px 64px;
   text-align: center;
   background: none;
   pointer-events: none;
@@ -378,15 +378,15 @@ body > main > .about {
 @media (max-width: 850px) {
   .header { flex-wrap: wrap; gap: 8px; }
   .header nav { width: 100%; flex-wrap: wrap; gap: 8px 14px; }
-  .video-hero .carousel-slide { min-height: max(650px, 78svh); }
-  .video-hero .carousel-copy { padding-top: 174px; }
+  .video-hero .carousel-slide { min-height: clamp(510px, 67svh, 570px); }
+  .video-hero .carousel-copy { padding-top: 155px; }
 }
 @media (max-width: 700px) {
   .header { top: 14px; width: calc(100% - 26px); padding: 9px 12px; }
   .header nav { gap: 3px 12px; }
   .header nav > a { min-height: 34px; }
   .header nav .store-nav-link { min-height: 34px; padding: 4px 8px; }
-  .video-hero .carousel-copy { padding-inline: 18px; }
+  .video-hero .carousel-copy { padding: 146px 18px 64px; }
   .video-hero .carousel-actions { margin-top: 18px; }
   body > main > section:not(.video-hero, .about) { width: calc(100% - 36px); }
   .services .service-art.service-photo { aspect-ratio: 5 / 4; }
